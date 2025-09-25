@@ -34,3 +34,18 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+
+# Abhishek Sethi Assignment 2
+
+## Project Overview
+This project is built using React.js / Next.js (specify which). It includes a dynamic product listing page and other features as per the assignment requirements.
+
+## Features
+- Dynamic product listing using Axios
+
+
+## Installation
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/Abhishek-kumar-sethi/Abhishek-sethi-assignment2.git
