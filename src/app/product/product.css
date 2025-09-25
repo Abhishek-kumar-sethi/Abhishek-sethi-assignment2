@@ -1,0 +1,130 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+  font-weight: 200;
+  font-style: normal;
+}
+
+section {
+  background-color: #000;
+  color: #fff;
+  height: auto;
+  width: 100%;
+}
+section > header {
+  height: auto;
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 50px;
+}
+section > header > div h1 {
+  font-family: "Inter", sans-serif;
+  font-weight: 200;
+  letter-spacing: 10px;
+}
+section > header > ul {
+  display: flex;
+  list-style: none;
+}
+section > header > ul > li > a {
+  font-weight: 300;
+  margin: 0 10px;
+  color: #fff;
+}
+section > nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+section > nav ul {
+  display: flex;
+  gap: 50px;
+  list-style: none;
+  padding: 10px 0 50px 0;
+}
+section > nav ul li a {
+  text-decoration: none;
+  color: #fff;
+  font-family: "Inter", sans-serif;
+  font-weight: 100;
+  transition: color 0.3s ease;
+}
+section > nav ul:hover li a {
+  color: #bbb;
+}
+section > nav ul li:hover a {
+  color: #fff;
+}
+section > figure {
+  padding: 20px 50px;
+  display: flex;
+  justify-content: space-between;
+}
+section main {
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  padding: 20px 50px;
+  height: auto;
+  width: 100%;
+}
+section main > header {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+}
+section main > section {
+  display: flex;
+  flex-wrap: wrap;
+  height: auto;
+  width: 100%;
+  justify-content: space-between;
+  gap: 100px;
+  padding: 50px 0;
+}
+section main > section > div {
+  height: auto;
+  width: 280px;
+}
+section main > section > div > header {
+  height: 90%;
+  width: 100%;
+  border-radius: 5px 5px 0px 0px;
+  scale: 1;
+  position: relative;
+}
+section main > section > div > header img {
+  height: 100%;
+  width: 100%;
+  -o-object-fit: contain;
+     object-fit: contain;
+  -o-object-position: center;
+     object-position: center;
+}
+section main > section > div > header:hover img {
+  scale: 1.1;
+  transition: 0.5s ease;
+}
+section main > section > div > header span {
+  position: absolute;
+  top: 20px;
+  right: 0;
+}
+section main > section > div > footer {
+  padding-top: 10px;
+  height: 10%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+section main > section > div > footer h2 {
+  font-size: 16px;
+}
+section main > section > div > footer > div {
+  padding: 10px 0;
+  display: flex;
+  justify-content: space-between;
+}/*# sourceMappingURL=product.css.map */
